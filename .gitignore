@@ -1,0 +1,46 @@
+# Build output
+bin/
+obj/
+out/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# IDE/editor folders
+.vs/
+.vscode/
+.idea/
+
+# Logs and temp files
+*.log
+*.tmp
+*.temp
+
+# Test and coverage output
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# NuGet and package cache artifacts
+packages/
+*.nupkg
+*.snupkg
+
+# EF Core local database artifacts
+*.db
+*.db-shm
+*.db-wal
+
+# Local environment secrets
+appsettings.Local.json
+appsettings.*.local.json
+.env
+.env.*
+
+# OS generated files
+.DS_Store
+Thumbs.db

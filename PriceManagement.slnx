@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="PriceManagement.API/PriceManagement.API.csproj" />
+  <Project Path="PriceManagement.Application/PriceManagement.Application.csproj" Id="923c80c2-3337-4f71-9de4-efa792f06f65" />
+  <Project Path="PriceManagement.Domain/PriceManagement.Domain.csproj" Id="6af0a271-aa2b-42b7-bf9f-b207bc5c5fb1" />
+  <Project Path="PriceManagement.Infrastructure/PriceManagement.Infrastructure.csproj" Id="3e641440-0f92-4c2b-b43c-9f754447dd1a" />
+</Solution>

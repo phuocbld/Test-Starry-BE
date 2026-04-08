@@ -1,0 +1,6 @@
+@PriceManagement.API_HostAddress = http://localhost:5283
+
+GET {{PriceManagement.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
